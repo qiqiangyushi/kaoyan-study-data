@@ -1,1 +1,171 @@
-{"schemaVersion":2,"phraseFile":"vocab/dc/phrases.json","books":[{"id":"770","name":"万用母词770","coverClass":"cover-770","themeClass":"theme-770","defaultUnits":77,"maxUnits":77,"totalUnits":77,"totalWords":647,"version":1,"shards":[{"path":"vocab/dc/book_770.json","version":1,"bytes":184722,"sha256":"b988413514c8c707a5442011a23c98ad36a33f69404fedefa5842d923aa85002","unitStart":1,"unitEnd":77,"count":647}]},{"id":"880","name":"升本母词880","coverClass":"cover-880","themeClass":"theme-880","defaultUnits":93,"maxUnits":93,"totalUnits":93,"totalWords":779,"version":1,"shards":[{"path":"vocab/dc/book_880.json","version":1,"bytes":210421,"sha256":"189219ece27552115adc966eb3c28a42dd0429c918597417477adf240a04f431","unitStart":1,"unitEnd":93,"count":779}]},{"id":"990","name":"考研母词990","coverClass":"cover-990","themeClass":"theme-990","defaultUnits":110,"maxUnits":110,"totalUnits":110,"totalWords":935,"version":1,"shards":[{"path":"vocab/dc/book_990.json","version":1,"bytes":253797,"sha256":"27c46d6aef91ab0790aa2222d30b3729f50a13d6f3039d4c74fc0ddb582bc0bd","unitStart":1,"unitEnd":110,"count":935}]},{"id":"kaoyan","name":"考研词汇全贯通","coverClass":"cover-kaoyan","themeClass":"theme-kaoyan","defaultUnits":221,"maxUnits":384,"totalUnits":384,"totalWords":3840,"version":1,"shards":[{"path":"vocab/dc/kaoyan_u001_u200.json","version":1,"bytes":704314,"sha256":"0e34a1e6983d8f7f1255f4738bf8329dc423e62f16708f3ff0ff4394026438ad","unitStart":1,"unitEnd":200,"count":2000},{"path":"vocab/dc/kaoyan_u201_u384.json","version":1,"bytes":648788,"sha256":"c70617713486d92798b6a21dd9eb75fd5664002d3fc1dd863dabf3863b9199ab","unitStart":201,"unitEnd":384,"count":1840}]},{"id":"nanxiao_y1","name":"英语一单词大观（真题构词版）","source":"来源：b站up主南萧时刻自信冷静（免费开源）","subtitle":"来源：b站up主南萧时刻自信冷静 · 327单元 (3263词)","layoutMode":"nanxiao_senses","coverClass":"cover-990","themeClass":"theme-990","defaultUnits":327,"maxUnits":327,"totalUnits":327,"totalWords":3263,"version":3,"shards":[{"path":"vocab/dc/nanxiao_y1_u001_u110.json","version":2,"bytes":2306167,"sha256":"d991615ca5b12ae53cfa2e0c3cbe01e64b5aee3cb256c2e859cdb94bed90a30e","unitStart":1,"unitEnd":110,"count":1100},{"path":"vocab/dc/nanxiao_y1_u111_u220.json","version":2,"bytes":1773707,"sha256":"ec9b3b9a52115a38ac1b3f34b8d68b43315868329d74ffddc80ded50841cbeaf","unitStart":111,"unitEnd":220,"count":1100},{"path":"vocab/dc/nanxiao_y1_u221_end.json","version":2,"bytes":1452554,"sha256":"52fcc8a21614d08be75d314b0487a1bfd66c800b8854be8d322456ff56e3868e","unitStart":221,"unitEnd":327,"count":1063}]},{"id":"wangwushu_1000","name":"王无术核心1000词（开源版）","source":"来源：王无术教研 · 极乐宝典免费开源版","subtitle":"来源：王无术教研 · 开源版 · 100单元 (1000词)","layoutMode":"compact_list","coverClass":"cover-880","themeClass":"theme-880","defaultUnits":100,"maxUnits":100,"totalUnits":100,"totalWords":1000,"version":3,"shards":[{"path":"vocab/dc/book_wangwushu_1000.json","version":2,"bytes":439116,"sha256":"eef2e6943f98862906e1dbec7978dffa020234f0bb86e0eea3975e800b20f802","unitStart":1,"unitEnd":100,"count":1000}]}]}
+{
+  "schemaVersion": 2,
+  "phraseFile": "vocab/dc/phrases.json",
+  "books": [
+    {
+      "id": "770",
+      "name": "万用母词770",
+      "coverClass": "cover-770",
+      "themeClass": "theme-770",
+      "defaultUnits": 77,
+      "maxUnits": 77,
+      "totalUnits": 77,
+      "totalWords": 647,
+      "version": 1,
+      "shards": [
+        {
+          "path": "vocab/dc/book_770.json",
+          "version": 1,
+          "bytes": 184722,
+          "sha256": "b988413514c8c707a5442011a23c98ad36a33f69404fedefa5842d923aa85002",
+          "unitStart": 1,
+          "unitEnd": 77,
+          "count": 647
+        }
+      ]
+    },
+    {
+      "id": "880",
+      "name": "升本母词880",
+      "coverClass": "cover-880",
+      "themeClass": "theme-880",
+      "defaultUnits": 93,
+      "maxUnits": 93,
+      "totalUnits": 93,
+      "totalWords": 779,
+      "version": 1,
+      "shards": [
+        {
+          "path": "vocab/dc/book_880.json",
+          "version": 1,
+          "bytes": 210421,
+          "sha256": "189219ece27552115adc966eb3c28a42dd0429c918597417477adf240a04f431",
+          "unitStart": 1,
+          "unitEnd": 93,
+          "count": 779
+        }
+      ]
+    },
+    {
+      "id": "990",
+      "name": "考研母词990",
+      "coverClass": "cover-990",
+      "themeClass": "theme-990",
+      "defaultUnits": 110,
+      "maxUnits": 110,
+      "totalUnits": 110,
+      "totalWords": 935,
+      "version": 1,
+      "shards": [
+        {
+          "path": "vocab/dc/book_990.json",
+          "version": 1,
+          "bytes": 253797,
+          "sha256": "27c46d6aef91ab0790aa2222d30b3729f50a13d6f3039d4c74fc0ddb582bc0bd",
+          "unitStart": 1,
+          "unitEnd": 110,
+          "count": 935
+        }
+      ]
+    },
+    {
+      "id": "kaoyan",
+      "name": "考研词汇全贯通",
+      "coverClass": "cover-kaoyan",
+      "themeClass": "theme-kaoyan",
+      "defaultUnits": 221,
+      "maxUnits": 384,
+      "totalUnits": 384,
+      "totalWords": 3840,
+      "version": 1,
+      "shards": [
+        {
+          "path": "vocab/dc/kaoyan_u001_u200.json",
+          "version": 1,
+          "bytes": 704224,
+          "sha256": "02dd638512beed1c86d388c62b03abb587411b61890b331a29d92ad9cf3dab31",
+          "unitStart": 1,
+          "unitEnd": 200,
+          "count": 2000
+        },
+        {
+          "path": "vocab/dc/kaoyan_u201_u384.json",
+          "version": 1,
+          "bytes": 648788,
+          "sha256": "c70617713486d92798b6a21dd9eb75fd5664002d3fc1dd863dabf3863b9199ab",
+          "unitStart": 201,
+          "unitEnd": 384,
+          "count": 1840
+        }
+      ]
+    },
+    {
+      "id": "nanxiao_y1",
+      "name": "英语一单词大观（真题构词版）",
+      "source": "来源：b站up主南萧时刻自信冷静（免费开源）",
+      "subtitle": "来源：b站up主南萧时刻自信冷静 · 327单元 (3263词)",
+      "layoutMode": "nanxiao_senses",
+      "coverClass": "cover-990",
+      "themeClass": "theme-990",
+      "defaultUnits": 327,
+      "maxUnits": 327,
+      "totalUnits": 327,
+      "totalWords": 3263,
+      "version": 3,
+      "shards": [
+        {
+          "path": "vocab/dc/nanxiao_y1_u001_u110.json",
+          "version": 2,
+          "bytes": 2306167,
+          "sha256": "d991615ca5b12ae53cfa2e0c3cbe01e64b5aee3cb256c2e859cdb94bed90a30e",
+          "unitStart": 1,
+          "unitEnd": 110,
+          "count": 1100
+        },
+        {
+          "path": "vocab/dc/nanxiao_y1_u111_u220.json",
+          "version": 2,
+          "bytes": 1773707,
+          "sha256": "ec9b3b9a52115a38ac1b3f34b8d68b43315868329d74ffddc80ded50841cbeaf",
+          "unitStart": 111,
+          "unitEnd": 220,
+          "count": 1100
+        },
+        {
+          "path": "vocab/dc/nanxiao_y1_u221_end.json",
+          "version": 2,
+          "bytes": 1452554,
+          "sha256": "52fcc8a21614d08be75d314b0487a1bfd66c800b8854be8d322456ff56e3868e",
+          "unitStart": 221,
+          "unitEnd": 327,
+          "count": 1063
+        }
+      ]
+    },
+    {
+      "id": "wangwushu_1000",
+      "name": "王无术核心1000词（开源版）",
+      "source": "来源：王无术教研 · 极乐宝典免费开源版",
+      "subtitle": "来源：王无术教研 · 开源版 · 100单元 (1000词)",
+      "layoutMode": "compact_list",
+      "coverClass": "cover-880",
+      "themeClass": "theme-880",
+      "defaultUnits": 100,
+      "maxUnits": 100,
+      "totalUnits": 100,
+      "totalWords": 1000,
+      "version": 3,
+      "shards": [
+        {
+          "path": "vocab/dc/book_wangwushu_1000.json",
+          "version": 2,
+          "bytes": 439116,
+          "sha256": "eef2e6943f98862906e1dbec7978dffa020234f0bb86e0eea3975e800b20f802",
+          "unitStart": 1,
+          "unitEnd": 100,
+          "count": 1000
+        }
+      ]
+    }
+  ]
+}
